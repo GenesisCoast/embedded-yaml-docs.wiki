@@ -1,0 +1,10 @@
+self.tests['contains'] = CustomJinjaTests.do_contains
+        self.tests['containsgttimes'] = CustomJinjaTests.do_contains_gttimes
+        self.tests['containstimes'] = CustomJinjaTests.do_contains_times
+        self.tests['endswith'] = CustomJinjaTests.do_endswith
+        self.tests['notcontains'] = CustomJinjaTests.do_not_contains
+        self.tests['notendswith'] = CustomJinjaTests.do_not_endswith
+        self.tests['notregexmatch'] = CustomJinjaTests.do_not_regexmatch
+        self.tests['notstartswith'] = CustomJinjaTests.do_not_startswith
+        self.tests['regexmatch'] = CustomJinjaTests.do_regexmatch
+        self.tests['startswith'] = CustomJinjaTests.
